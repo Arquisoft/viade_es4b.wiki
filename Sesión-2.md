@@ -1,0 +1,1 @@
+A la sesión de hoy hemos asistido: Manuel Arroyo, René San José Posada, Javier González Fernández, Pablo González Argüelles, Carlos De Benito Álvarez, Andrés Fernández González y Eric Andrés Obaya. Creamos la rama develop y asignamos los subgrupos para empezar con el desarrollo de cada parte de la documentación. 
