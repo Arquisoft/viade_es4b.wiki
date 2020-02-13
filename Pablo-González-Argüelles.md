@@ -1,0 +1,1 @@
+He hecho el apartado 4, el apartado 11, he creado y colaborado en el apartado 12, que es el glosario, y he hecho el apartado 3 junto a otro compañero.
