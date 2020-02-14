@@ -1,0 +1,1 @@
+He realizado el apartado 5 y el apartado 1 con otro compañero.
