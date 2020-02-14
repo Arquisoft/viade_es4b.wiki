@@ -1,0 +1,1 @@
+Hice el apartado 3.2 y el apartado 9 de la documentación.
